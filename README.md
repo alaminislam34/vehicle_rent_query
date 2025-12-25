@@ -132,4 +132,3 @@ Feel free to use, modify, and share.
 
 ---
 
-⭐ If this helped you, consider starring the repository!
